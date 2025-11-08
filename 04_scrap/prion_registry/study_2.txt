@@ -1,0 +1,444 @@
+Hide glossary
+Glossary
+
+Study record managers: refer to the Data Element Definitions if submitting registration or results information.
+
+Search for terms
+
+Accepts healthy volunteers
+Active comparator arm
+Adverse event
+Age or age group
+All-cause mortality
+Allocation
+Arm
+Arm type
+Baseline characteristics
+Canceled submission
+Certain agreements
+Certification
+Certification/extension first posted
+Certification/extension first submitted
+Certification/extension first submitted that met QC criteria
+Clinical study
+Clinical trial
+ClinicalTrials.gov identifier (NCT number)
+Collaborator
+Condition/disease
+Contact
+Cross-over assignment
+Data Monitoring Committee (DMC)
+Early Phase 1 (formerly listed as Phase 0)
+Eligibility criteria
+Enrollment
+Exclusion criteria
+Expanded access
+Expanded access status
+Expanded access type
+Experimental arm
+Extension request
+Facility name
+Factorial assignment
+FDAAA 801 Violations
+First posted
+First submitted
+First submitted that met QC criteria
+Food and Drug Administration Amendments Act of 2007, Section 801 (FDAAA 801)
+Funder type
+Gender-based eligibility
+Group/cohort
+Human subjects protection review board
+Inclusion criteria
+Informed consent
+Informed consent form (ICF)
+Intervention model
+Intervention/treatment
+Interventional study (clinical trial)
+Investigator
+Last update posted
+Last update submitted
+Last update submitted that met QC criteria
+Last verified
+Location
+Location countries
+Masking
+NCT number
+No intervention arm
+Observational study
+Observational study model
+Other adverse event
+Other study IDs
+Other terms
+Outcome measure
+Parallel assignment
+Participant flow
+Patient registry
+Phase
+Phase 1
+Phase 2
+Phase 3
+Phase 4
+Phase Not Applicable
+Placebo
+Placebo comparator arm
+Primary completion date
+Primary outcome measure
+Primary purpose
+Principal investigator (PI)
+Protocol
+Quality control (QC) review
+Randomized allocation
+Recruitment status
+Registration
+Removed location countries
+Reporting group
+Responsible party
+Results database
+Results delayed
+Results first posted
+Results first posted with QC comments
+Results first submitted
+Results first submitted that met QC criteria
+Results returned after quality control review
+Results submitted to ClinicalTrials.gov
+Secondary outcome measure
+Serious adverse event
+Sex
+Sham comparator arm
+Single group assignment
+Sort studies by
+Sponsor
+Statistical analysis plan (SAP)
+Status
+Study completion date
+Study design
+Study documents
+Study IDs
+Study record
+Study registry
+Study results
+Study start date
+Study type
+Submitted date
+Title
+Title acronym
+Type of intervention
+U.S. Agency for Healthcare Research and Quality (AHRQ)
+U.S. Food and Drug Administration (FDA)
+Unknown
+
+An official website of the United States government
+
+Here’s how you know
+Skip to main page content
+Notice
+
+Because of a lapse in government funding, the information on this website may not be up to date, transactions submitted via the website may not be processed, and the agency may not be able to respond to inquiries until appropriations are enacted. The NIH Clinical Center (the research hospital of NIH) is open. For more details about its operating status, please visit cc.nih.gov. Updates regarding government operating status and resumption of normal operations can be found at opm.gov.
+
+PRS Login
+Find Studies
+Study Basics
+Submit Studies
+Data and API
+Policy
+About
+My Saved Studies (0)
+HomeSearch ResultsStudy Record
+
+The U.S. government does not review or approve the safety and science of all studies listed on this website.
+
+Read our full disclaimer for details.
+
+Active, not recruiting
+PrProfile: A Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of ION717
+ClinicalTrials.gov ID NCT06153966
+Sponsor Ionis Pharmaceuticals, Inc.
+Information provided by Ionis Pharmaceuticals, Inc. (Responsible Party)
+Last Update Posted 2024-12-27
+Download
+Save
+Expand all content
+Collapse all content
+Study DetailsResearcher ViewNo Results PostedRecord History
+On this page
+Study Overview
+Contacts and Locations
+Participation Criteria
+Study Plan
+Collaborators and Investigators
+Study Record Dates
+More Information
+Study Overview
+Brief Summary
+The purpose of this study is to evaluate the safety, tolerability, pharmacokinetics and pharmacodynamics of intrathecal (IT) delivery of ION717.
+Detailed Description
+This is a first-in-human, randomized, multi-center study in participants with prion disease. Eligible participants will receive ION717 and placebo. The study will consist of a screening period of up to 6 weeks, a 30-week double-blind treatment period, a 70-week open-label extension period and a 32-week post-treatment period. During the double-blind period, the order of ION717 and placebo doses will be randomized and blinded to participants, study sites and the Sponsor. During the open-label extension period, all participants will receive ION717. Multiple dose levels will be tested.
+Official Title
+A Phase 1/2a Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Intrathecally Administered ION717 in Patients With Prion Disease
+Conditions 
+Prion Disease
+Intervention / Treatment 
+Drug: ION717
+Drug: Placebo
+Other Study ID Numbers 
+ION717-CS2
+2023-503355-98 ( EudraCT Number )
+Study Start (Actual) 
+2024-01-04
+Primary Completion (Estimated) 
+2025-07
+Study Completion (Estimated) 
+2027-07
+Enrollment (Actual) 
+56
+Study Type 
+Interventional
+Phase 
+Phase 1
+Phase 2
+Resource links provided by the National Library of Medicine 
+MedlinePlus Genetics related topics:  Prion disease 
+FDA Drug and Device Resources
+Contacts and Locations
+
+This section provides contact details for people who can answer questions about joining this study, and information on where this study is taking place.
+
+To learn more, please see the Contacts and Locations section in How to Read a Study Record.
+
+This study has 16 locations
+United States
+California Locations
+Los Angeles, California, United States, 90095
+
+UCLA Neurology Clinic
+
+Colorado Locations
+Denver, Colorado, United States, 80204
+
+University of Colorado Hospital
+
+Massachusetts Locations
+Boston, Massachusetts, United States, 02114
+
+Massachusetts General Hospital
+
+New York Locations
+New York, New York, United States, 10016
+
+NYU Langone Health
+
+Ohio Locations
+Cleveland, Ohio, United States, 44106
+
+University Hospitals Cleveland Medical Center
+
+Australia
+Parkville, Australia, 3050
+
+Royal Melbourne Hospital
+
+Canada
+Alberta Locations
+Edmonton, Alberta, Canada, T6G 2M8
+
+University of Alberta
+
+Quebec Locations
+Montreal, Quebec, Canada, H3A 2B4
+
+McGill University Health Centre
+
+France
+Paris, France, 75013
+
+Hôpital Universitaire Pitié Salpêtrière
+
+Germany
+Göttingen, Germany, 37075
+
+University Medical Center Göttingen
+
+Israel
+Tel Aviv, Israel, 6423906
+
+Tel Aviv Sourasky Medical Center
+
+Italy
+Milan, Italy, 20133
+
+Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta
+
+Japan
+Isesaki-shi Locations
+Gunma, Isesaki-shi, Japan, 372-0006
+
+Mihara Memorial Hospital
+
+Kodaira-shi Locations
+Tokyo, Kodaira-shi, Japan, 187-8551
+
+National Center of Neurology and Psychiatry
+
+Shimonoseki-shi Locations
+Yamaguchi, Shimonoseki-shi, Japan, 751-0826
+
+Neuromuscular Center Yoshimizu Hospital
+
+Spain
+Barcelona, Spain, 08036
+
+Hospital Clinic De Barcelona
+
+Click to view interactive map
+Participation Criteria
+Researchers look for people who fit a certain description, called eligibility criteria. Some examples of these criteria are a person's general health condition or prior treatments.
+
+For general information about clinical research, read Learn About Studies.
+Eligibility Criteria
+Description
+
+Key Inclusion Criteria
+
+A confirmed diagnosis of probable or definite prion disease.
+Early-stage prion disease at the time of Screening.
+Willing to meet all study requirements, including travel to Study Center, procedures, measurements and visits.
+Patients must have a caregiver who is ≥ 18 years old and who is able and willing to facilitate the patient's involvement, to the best of their ability, for the duration of the trial; caregivers must also be able and willing to provide information about themselves and the patient for the duration of the trial.
+Aged ≥ 18 at the time of informed consent.
+
+Key Exclusion Criteria
+
+Clinically significant abnormalities in medical history, laboratory tests or physical examination that would render a patient unsuitable for inclusion.
+Any contraindication or unwillingness to undergo an MRI.
+Obstructive hydrocephalus, presence of a functional ventriculoperitoneal shunt for the drainage of cerebrospinal fluid (CSF) or an implanted central nervous system (CNS) catheter.
+Known brain or spinal disease that would interfere with the LP process, CSF circulation or safety assessment.
+Have any other condition, which, in the opinion of the Investigator would make the patient unsuitable for inclusion or could interfere with the patient participating in or completing the study.
+Ages Eligible for Study 
+18 Years and older (Adult,  Older Adult )
+Sexes Eligible for Study 
+All
+Accepts Healthy Volunteers 
+No
+Study Plan
+
+This section provides details of the study plan, including how the study is designed and what the study is measuring.
+
+Expand all / Collapse all
+How is the study designed?
+Design Details
+Primary Purpose  : Treatment
+Allocation  : Randomized
+Interventional Model  : Parallel Assignment
+Masking  : Double (ParticipantInvestigator)
+
+Arms and Interventions
+
+Participant Group/Arm 	Intervention/Treatment 
+Experimental: ION717 + Placebo, Regimen 1
+Participants will receive multiple doses of study drug (ION717 and placebo) during the 30-week double-blind treatment period; the order of doses is blinded. Participants will then receive multiple doses of ION717 during the 70-week open-label extension period.
+	Drug: ION717
+
+ION717 will be administered by IT injection.
+
+Drug: Placebo
+
+Placebo-matching ION717 will be administered by IT injection.
+
+
+Experimental: ION717 + Placebo, Regimen 2
+Participants will receive multiple doses of study drug (ION717 and placebo) during the 30-week double-blind treatment period; the order of doses is blinded. Participants will then receive multiple doses of ION717 during the 70-week open-label extension period.
+	Drug: ION717
+
+ION717 will be administered by IT injection.
+
+Drug: Placebo
+
+Placebo-matching ION717 will be administered by IT injection.
+
+What is the study measuring?
+Primary Outcome Measures 
+Outcome Measure	Measure Description	Time Frame
+Incidence of treatment-emergent adverse events.	 	Baseline up to Week 33
+Secondary Outcome Measures 
+Outcome Measure	Measure Description	Time Frame
+Maximum Observed Plasma Concentration (Cmax) of ION717	 	on Day 1 and Week 9
+Area Under the Plasma Concentration-time Curve (AUC) of ION717	 	on Day 1 and Week 9
+Half-life (t1/2λz) of ION717 in Plasma	 	on Day 1 and Week 9
+Cerebrospinal fluid (CSF) Concentration of ION717	 	Pre-dose and at multiple points post-dose up to Week 33
+Amount of ION717 Excreted in Urine	 	Post-dose on Day 1
+Percent Change from Baseline in Prion Protein (PrP) Concentration in CSF	 	Pre-dose and at multiple points post-dose up to Week 33
+Collaborators and Investigators
+This is where you will find people and organizations involved with this study.
+Sponsor 
+Ionis Pharmaceuticals, Inc.
+Study Record Dates
+These dates track the progress of study record and summary results submissions to ClinicalTrials.gov. Study records and reported results are reviewed by the National Library of Medicine (NLM) to make sure they meet specific quality control standards before being posted on the public website.
+Study Registration Dates
+First Submitted 
+2023-11-21
+First Submitted that Met QC Criteria 
+2023-11-29
+First Posted 
+2023-12-01
+Study Record Updates
+Last Update Submitted that met QC Criteria 
+2024-12-24
+Last Update Posted 
+2024-12-27
+Last Verified 
+2024-12
+More Information
+Record History
+Expand all / Collapse all
+Terms related to this study
+Additional Relevant MeSH Terms
+Central Nervous System Infections
+Infections
+Central Nervous System Diseases
+Nervous System Diseases
+Neurodegenerative Diseases
+Prion Diseases
+Plan for Individual Participant Data (IPD)
+Plan to Share Individual Participant Data (IPD)?
+Yes
+IPD Plan Description
+Ionis may share anonymized individual participant data, aggregated clinical data, and other types of data that support the results in this study. Data requests from qualified researchers will be considered once all three of the following criteria are met: (1) 12 months from marketing approval of the study drug in both the United States and European Union; (2) 18 months from conclusion of the study; and (3) 6 months from publication of study article. Access would be via a secure environment and is contingent upon approval of a research proposal and entry into an appropriate data use agreement. Requests to access data can be submitted via the website https://vivli.org/ourmember/ionis/.
+IPD Sharing Url
+https://vivli.org/ourmember/ionis/
+Drug and device information, study documents, and helpful links
+Studies a U.S. FDA-Regulated Drug Product
+Yes
+Studies a U.S. FDA-Regulated Device Product
+No
+About
+About ClinicalTrials.gov
+Release Notes
+Site Map
+Help
+Give us feedback
+Glossary
+Customer Support
+Legal
+Disclaimer
+Terms and Conditions
+National Library of Medicine
+8600 Rockville Pike, Bethesda, MD 20894
+
+ClinicalTrials.gov
+
+An official website of the U.S. Department of Health and Human Services, National Institutes of Health, National Library of Medicine, and National Center for Biotechnology Information.
+
+About HHS
+About NIH
+About NLM
+About NCBI
+Accessibility support
+FOIA requests
+No FEAR Act data
+Office of the Inspector General
+Privacy policy
+HHS Vulnerability Disclosure
+Looking for U.S. government information and services?Visit USA.gov
+
+Revision: v3.2.0
+
+HHS Vulnerability Disclosure

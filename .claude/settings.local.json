@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(uv venv:*)",
+      "Bash(uv pip install:*)",
+      "Bash(prionScriptsplaywright.exe install chromium)",
+      "Bash(./prion/Scripts/playwright.exe install:*)",
+      "Bash(./prion/Scripts/python.exe:*)",
+      "Bash(move:*)",
+      "Bash(tree:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
